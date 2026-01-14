@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="hearts">
+    <span class="heart" style="left:10%; animation-duration:8s;">💖</span>
+    <span class="heart" style="left:30%; animation-duration:10s;">💕</span>
+    <span class="heart" style="left:50%; animation-duration:9s;">💗</span>
+    <span class="heart" style="left:70%; animation-duration:11s;">💓</span>
+    <span class="heart" style="left:90%; animation-duration:8s;">💞</span>
+</div>
+
+<div class="card">
+<h1>Hi, Wof! 🎉</h1>
+
+<p>
+Timakasi ya sudah mau nyempetin waktumu buat buka web yang ga seberapa ini, semoga kamu suka ya wof 💖.
+</p>
+
+<p>
+Sekali lagi Happy born day, Wof! the man who makes my world go 'round! 
+Wish u the best and nothing less on ur special day, babe! 🎉🎉
+</p>
+
+<p>
+Happy 16 y.o bb, semoga diumur ini kamu bisa jadi pribadi yang lebih, lebih, lebih baik lagi.
+Panjang umur, sehat selalu, bisa membanggakan kedua orangtuamu, makin semangat sekolah & belajarnya, makin semangat juga 
+ekskul & raih prestasinya, makin sabar ngehadepin aku yang setengah gila ini hehe, makin sayang sama aku,
+dipermudah segala urusannya. Wish you all the best deh pokoknya! 💖💖💖
+</p>
+
+<p>
+One more, thankies atas semua hal yang udah kamu kasih ke aku, maaf kalo aku belum bisa jadi yang
+terbaik buat kamu tapi kalo kamu tau, aku selalu berusaha matimatian supaya bisa jadi yang terbaik buat kamu.
+</p>
+
+
+<a href="page1.html" class="btn">Next 💕</a>
+</div>
+
+<audio id="bgm" loop>
+<source src="romantic.mp3">
+</audio>
+
+<script>
+const music = document.getElementById("bgm");
+music.currentTime = localStorage.getItem("musicTime") || 0;
+music.play();
+setInterval(()=>localStorage.setItem("musicTime", music.currentTime),500);
+</script>
+
+</body>
+</html>

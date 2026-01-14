@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+    font-family: 'Segoe UI', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    overflow-y: auto;   /* ✅ BISA SCROLL */
+    padding: 40px 15px;
+}
+
+/* ================= CARD ================= */
+.card {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+
+    width: 100%;
+    max-width: 420px;   /* ✅ TEKS TIDAK MELEBAR */
+    
+    box-shadow: 0 20px 40px rgba(255,105,180,0.25);
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #ff69b4;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;   /* ✅ TEKS LEBIH ENAK DIBACA */
+    margin-bottom: 15px;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 32px;
+    background: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: #ff4fa1;
+}
+
+/* ================= FOTO ================= */
+.photo {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 15px 30px rgba(255,105,180,0.3);
+}
+
+/* ================= LOVE BACKGROUND ================= */
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 24px;
+    animation: floatUp linear infinite;
+    opacity: 0.9;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
